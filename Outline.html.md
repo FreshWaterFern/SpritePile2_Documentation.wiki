@@ -11,7 +11,7 @@
 <li>Diagonal (Top-left, top-right, bottom-left, and bottom-right)</li>
 <li>All sides (Up, down, left, right, top-left, top-right, bottom-left, and bottom-right)</li>
 </ul>
-<p><img src="https://i.imgur.com/b6vbbcj.gif" alt="enter image description here"></p>
+<p><img src="https://i.imgur.com/1k3y191.gif" alt="enter image description here"></p>
 </div>
 </body>
 
