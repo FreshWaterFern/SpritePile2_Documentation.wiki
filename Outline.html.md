@@ -12,8 +12,6 @@
 <li>All sides (Up, down, left, right, top-left, top-right, bottom-left, and bottom-right)</li>
 </ul>
 <p><img src="https://i.imgur.com/Bf4R331.gif" alt="enter image description here"></p>
-<h2 id="limitations">Limitations</h2>
-<p>Backing up massive canvases every time you make a change to your project can really be taxing on memory. Be sure to keep an eye on memory usage if you are working with a larger canvas and to lower the number of <strong>undo steps</strong> in the performance settings if necessary.</p>
 </div>
 </body>
 
