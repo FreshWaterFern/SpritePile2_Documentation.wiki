@@ -49,7 +49,6 @@
 <ul>
 <li><a href="./PerformanceCanvasSize.html"><strong>Canvas Size</strong></a></li>
 <li><a href="./PerformanceTools.html"><strong>Tools</strong></a></li>
-<li><a href="./PerformanceTargetFramerate.html"><strong>Target Framerate</strong></a></li>
 </ul>
 <h2 id="steam-workshop">Steam Workshop</h2>
 <ul>
