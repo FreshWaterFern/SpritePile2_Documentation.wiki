@@ -38,6 +38,7 @@
 <li><a href="./Circle.html"><strong>Circle</strong></a></li>
 <li><a href="./ColorReplace.html"><strong>Color Replace</strong></a></li>
 <li><a href="./ColorPicker.html"><strong>Color Picker</strong></a></li>
+<li><a href="./Move.html"><strong>Move</strong></a></li>
 </ul>
 <h2 id="import">Import</h2>
 <ul>
