@@ -3,7 +3,7 @@
 
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
-<h1 id="undoredo">Undo/Redo</h1>
+<h1 id="undoredo">Edit - Undo/Redo</h1>
 <h2 id="basics">Basics</h2>
 <p>This feature is meant to behave exactly as you would expect if you used other software. Undo will step the program back to the previous state and redo will return the program to where it was before you pressed undo. All features are covered by this functionality besides the following exceptions:</p>
 <ul>
