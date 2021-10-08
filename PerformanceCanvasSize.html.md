@@ -6,7 +6,7 @@
 <h1 id="performance---canvas-size">Performance - Canvas Size</h1>
 <p>The size of your canvas directly affects performance. It is biggest factor in terms of performance issues so be sure to read this section carefully!</p>
 <h2 id="recommended-canvas-size">Recommended Canvas Size</h2>
-<p>A canvas size between <strong>4x4x4</strong> and <strong>128x128x128</strong> is recommended if you want to experience SpritePile 2.0 with no hiccups. For some users <strong>256x256x256</strong> may not be too much of an issue.</p>
+<p>A canvas size between <strong>4x4x1</strong> and <strong>128x128x128</strong> is recommended if you want to experience SpritePile 2.0 with no hiccups. For some users <strong>256x256x256</strong> may not be too much of an issue.</p>
 <h2 id="limitations">Limitations</h2>
 <p>The main problem with using a massive canvas is that we have multiple layers (images) which requires a lot of memory. Beyond the canvas that you are drawing on each layer has to be drawn in the preview window.</p>
 <p>To prevent users from crashing SpritePile due to a lack of memory, I have set a maximum size of <strong>1024x1024x1024</strong>.</p>
