@@ -13,18 +13,18 @@
 <h2 id="edit">Edit</h2>
 <ul>
 <li><a href="./UndoRedo"><strong>Undo/Redo</strong></a></li>
-<li><a href="./ResizeCanvas.html"><strong>Resize Canvas</strong></a></li>
-<li><a href="./Outline.html"><strong>Outline</strong></a></li>
+<li><a href="./ResizeCanvas"><strong>Resize Canvas</strong></a></li>
+<li><a href="./Outline"><strong>Outline</strong></a></li>
 </ul>
 <h2 id="preview">Preview</h2>
 <ul>
-<li><a href="./View2D.html"><strong>2D View</strong></a></li>
-<li><a href="./View3D.html"><strong>3D View</strong></a></li>
+<li><a href="./View2D"><strong>2D View</strong></a></li>
+<li><a href="./View3D"><strong>3D View</strong></a></li>
 </ul>
 <h2 id="layers">Layers</h2>
 <ul>
-<li><a href="./AddingRemovingLayers.html"><strong>Adding/Removing</strong></a></li>
-<li><a href="./DrawingOnMultipleLayers.html"><strong>Drawing On Multiple Layers</strong></a></li>
+<li><a href="./AddingRemovingLayers"><strong>Adding/Removing</strong></a></li>
+<li><a href="./DrawingOnMultipleLayers"><strong>Drawing On Multiple Layers</strong></a></li>
 </ul>
 <h2 id="drawing">Drawing</h2>
 <ul>
@@ -42,24 +42,24 @@
 </ul>
 <h2 id="import">Import</h2>
 <ul>
-<li><a href="./ImportSlices.html"><strong>Slices</strong></a></li>
-<li><a href="./ImportSprite.html"><strong>Sprite</strong></a></li>
+<li><a href="./ImportSlices"><strong>Slices</strong></a></li>
+<li><a href="./ImportSprite"><strong>Sprite</strong></a></li>
 </ul>
 <h2 id="export">Export</h2>
 <ul>
-<li><a href="./ExportSlices.html"><strong>Slices</strong></a></li>
-<li><a href="./ExportGif.html"><strong>GIF</strong></a></li>
-<li><a href="./ExportOBJ.html"><strong>OBJ</strong></a></li>
+<li><a href="./ExportSlices"><strong>Slices</strong></a></li>
+<li><a href="./ExportGif"><strong>GIF</strong></a></li>
+<li><a href="./ExportOBJ"><strong>OBJ</strong></a></li>
 </ul>
 <h2 id="performance">Performance</h2>
 <ul>
-<li><a href="./PerformanceCanvasSize.html"><strong>Canvas Size</strong></a></li>
-<li><a href="./PerformanceTools.html"><strong>Tools</strong></a></li>
+<li><a href="./PerformanceCanvasSize"><strong>Canvas Size</strong></a></li>
+<li><a href="./PerformanceTools"><strong>Tools</strong></a></li>
 </ul>
 <h2 id="steam-workshop">Steam Workshop</h2>
 <ul>
-<li><a href="./WorkshopBrowse.html"><strong>Browse</strong></a></li>
-<li><a href="./WorkshopUpload.html"><strong>Upload</strong></a></li>
+<li><a href="./WorkshopBrowse"><strong>Browse</strong></a></li>
+<li><a href="./WorkshopUpload"><strong>Upload</strong></a></li>
 </ul>
 <blockquote>
 <p>Created by Sebastian Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
