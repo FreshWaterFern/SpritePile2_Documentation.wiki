@@ -28,17 +28,17 @@
 </ul>
 <h2 id="drawing">Drawing</h2>
 <ul>
-<li><a href="./Pencil.html"><strong>Pencil</strong></a></li>
-<li><a href="./Brush.html"><strong>Brush</strong></a></li>
-<li><a href="./Eraser.html"><strong>Eraser</strong></a></li>
-<li><a href="./Bucket2D.html"><strong>Bucket 2D</strong></a></li>
-<li><a href="./Bucket3D.html"><strong>Bucket 3D</strong></a></li>
-<li><a href="./Line.html"><strong>Line</strong></a></li>
-<li><a href="./Rectangle.html"><strong>Rectangle</strong></a></li>
-<li><a href="./Circle.html"><strong>Circle</strong></a></li>
-<li><a href="./ColorReplace.html"><strong>Color Replace</strong></a></li>
-<li><a href="./ColorPicker.html"><strong>Color Picker</strong></a></li>
-<li><a href="./Move.html"><strong>Move</strong></a></li>
+<li><a href="./Pencil"><strong>Pencil</strong></a></li>
+<li><a href="./Brush"><strong>Brush</strong></a></li>
+<li><a href="./Eraser"><strong>Eraser</strong></a></li>
+<li><a href="./Bucket2D"><strong>Bucket 2D</strong></a></li>
+<li><a href="./Bucket3D"><strong>Bucket 3D</strong></a></li>
+<li><a href="./Line"><strong>Line</strong></a></li>
+<li><a href="./Rectangle"><strong>Rectangle</strong></a></li>
+<li><a href="./Circle"><strong>Circle</strong></a></li>
+<li><a href="./ColorReplace"><strong>Color Replace</strong></a></li>
+<li><a href="./ColorPicker"><strong>Color Picker</strong></a></li>
+<li><a href="./Move"><strong>Move</strong></a></li>
 </ul>
 <h2 id="import">Import</h2>
 <ul>
