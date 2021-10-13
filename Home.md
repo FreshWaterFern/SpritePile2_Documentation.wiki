@@ -8,7 +8,7 @@
 <h1 id="table-of-contents">Table of Contents</h1>
 <h2 id="basic-functionality">Basic functionality</h2>
 <ul>
-<li><a href="./https://github.com/Seabass-PE/SpritePile2_Documentation/wiki/NewProjectSavingLoading"><strong>New project, saving, and loading</strong></a></li>
+<li><a href="./NewProjectSavingLoading"><strong>New project, saving, and loading</strong></a></li>
 </ul>
 <h2 id="edit">Edit</h2>
 <ul>
