@@ -12,7 +12,7 @@
 </ul>
 <h2 id="edit">Edit</h2>
 <ul>
-<li><a href="./UndoRedo.html"><strong>Undo/Redo</strong></a></li>
+<li><a href="./UndoRedo"><strong>Undo/Redo</strong></a></li>
 <li><a href="./ResizeCanvas.html"><strong>Resize Canvas</strong></a></li>
 <li><a href="./Outline.html"><strong>Outline</strong></a></li>
 </ul>
