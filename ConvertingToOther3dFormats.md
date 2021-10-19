@@ -25,10 +25,11 @@
 <p>Now you just need to find your file and import it!</p>
 <h2 id="fixing-rotation-issue">5) Fixing Rotation Issue</h2>
 <p>When you first import the OBJ model you’ll notice that it’s rotated. This is easy to fix!</p>
-<p><img src="https://i.imgur.com/Cpd9b4N.png" alt=""><br>
-Just click on the model (in the 3D space) and then you’ll see on the right-hand side of the screen that you have some new options! Look for the rotation that is set to 90 and change it to 0.</p>
-<p><img src="https://i.imgur.com/XDdxHjV.png" alt=""><br>
-If you’ve done it correctly then your model should now be rotated properly.</p>
+<p><img src="https://i.imgur.com/Cpd9b4N.png" alt=""></p>
+<p>Just click on the model (in the 3D space) and then you’ll see on the right-hand side of the screen that you have some new options! Look for the rotation that is set to 90 and change it to 0.</p>
+<p><img src="https://i.imgur.com/pbN6zPs.png" alt=""></p>
+<p><img src="https://i.imgur.com/XDdxHjV.png" alt=""></p>
+<p>If you’ve done it correctly then your model should now be rotated properly.</p>
 <p><img src="https://i.imgur.com/iCF9dq8.png" alt=""></p>
 <h2 id="export-to-your-desired-file-format">6) Export To Your Desired File Format</h2>
 <p>Finally we just need to export our model to our desired file format. For <strong>.FBX</strong> you would go <strong>File</strong> --&gt; <strong>Export</strong> --&gt; <strong>FBX (.fbx)</strong>.</p>
