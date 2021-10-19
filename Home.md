@@ -63,7 +63,7 @@
 </ul>
 <h2 id="guides">Guides</h2>
 <ul>
-<li><a href="./convertingtoother3dformats"><strong>Converting To Other 3D File Formats</strong></a></li>
+<li><a href="./ConvertingToOther3dFormats"><strong>Converting To Other 3D File Formats</strong></a></li>
 </ul>
 <blockquote>
 <p>Created by Sebastian Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
