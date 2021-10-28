@@ -60,7 +60,7 @@
 <ul>
 <li><a href="./ConvertingToOther3dFormats"><strong>Converting To Other 3D File Formats</strong></a></li>
 </ul>
-<h2 id="extra">Extra</h2>
+<h2 id="miscellaneous">Miscellaneous</h2>
 <ul>
 <li><a href="./KeyboardShortcuts"><strong>Keyboard Shortcuts</strong></a></li>
 <li><a href="./Juice"><strong>Juice</strong></a></li>
