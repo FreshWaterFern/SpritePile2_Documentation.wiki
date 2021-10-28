@@ -3,7 +3,7 @@
 
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
-<h1 id="layers---drawing-and-selecting-multiple-layers">Layers - Drawing And Selecting Multiple Layers</h1>
+<h1 id="layers---drawingselecting-multiple-layers">Layers - Drawing/Selecting Multiple Layers</h1>
 <p>Drawing on multiple layers allows you to easily create tall structures and save time in general.</p>
 <h2 id="singular-selection">Singular Selection</h2>
 <p>You can select additional layers by holding <em>Control</em> and selecting individual layers.</p>
