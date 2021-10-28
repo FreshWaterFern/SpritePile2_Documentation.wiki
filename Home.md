@@ -23,8 +23,8 @@
 </ul>
 <h2 id="layers">Layers</h2>
 <ul>
-<li><a href="./AddingRemovingLayers"><strong>Adding/Removing</strong></a></li>
-<li><a href="./DrawingAndSelectingMultipleLayers"><strong>Drawing And Selecting Multiple Layers</strong></a></li>
+<li><a href="./AddingRemovingLayers"><strong>Adding/Removing Layers</strong></a></li>
+<li><a href="./DrawingSelectingMultipleLayers"><strong>Drawing And Selecting Multiple Layers</strong></a></li>
 </ul>
 <h2 id="drawing">Drawing</h2>
 <ul>
