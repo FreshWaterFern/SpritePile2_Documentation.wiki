@@ -56,14 +56,10 @@
 <li><a href="./PerformanceCanvasSize"><strong>Canvas Size</strong></a></li>
 <li><a href="./PerformanceTools"><strong>Tools</strong></a></li>
 </ul>
-<h2 id="steam-workshop">Steam Workshop</h2>
-<ul>
-<li><a href="./WorkshopBrowse"><strong>Browse</strong></a></li>
-<li><a href="./WorkshopUpload"><strong>Upload</strong></a></li>
-</ul>
 <h2 id="guides">Guides</h2>
 <ul>
 <li><a href="./ConvertingToOther3dFormats"><strong>Converting To Other 3D File Formats</strong></a></li>
+<li><a href="./KeyboardShortcuts"><strong>Keyboard Shortcuts</strong></a></li>
 </ul>
 <blockquote>
 <p>Created by Sebastian Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
