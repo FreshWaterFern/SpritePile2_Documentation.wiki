@@ -1,10 +1,3 @@
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome</title>
-  <link rel="stylesheet" href="https://stackedit.io/style.css" />
-</head>
-
 <body class="stackedit">
   <div class="stackedit__html"><h1 id="spritepile-2.0">SpritePile 2.0</h1>
 <p>This tool was designed with the intention of making sprite stack art easier to create. It provides many of the expected tools for drawing and a number of very useful export options.</p>
