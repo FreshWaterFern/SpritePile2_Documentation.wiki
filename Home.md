@@ -13,6 +13,10 @@
 <li><a href="./ResizeCanvas"><strong>Resize Canvas</strong></a></li>
 <li><a href="./Outline"><strong>Outline</strong></a></li>
 </ul>
+<h2 id="color-palette">Color Palette</h2>
+<ul>
+<li><a href="./ColorPalette"><strong>Edit/Load/Save</strong></a></li>
+</ul>
 <h2 id="preview">Preview</h2>
 <ul>
 <li><a href="./Preview2D"><strong>2D Preview</strong></a></li>
