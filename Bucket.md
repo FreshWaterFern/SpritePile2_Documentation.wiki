@@ -1,5 +1,7 @@
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
+<h2 id="toggling-between-the-two-buckets">Toggling between the two buckets</h2>
+<p>You can click the bucket tool a second time to toggle between 2D and 3D mode.</p>
 <h1 id="bucket-2d">Bucket 2D</h1>
 <h2 id="basics">Basics</h2>
 <p>Pressing the left mouse button will fill an area with the selected color. Right clicking will act as an eraser unless the secondary color setting is enabled.</p>
