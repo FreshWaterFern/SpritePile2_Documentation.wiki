@@ -1,5 +1,9 @@
-<!DOCTYPE html>
-<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
 
 <body class="stackedit">
   <div class="stackedit__html"><h1 id="spritepile-2.0">SpritePile 2.0</h1>
@@ -18,8 +22,8 @@
 </ul>
 <h2 id="preview">Preview</h2>
 <ul>
-<li><a href="./View2D"><strong>2D View</strong></a></li>
-<li><a href="./View3D"><strong>3D View</strong></a></li>
+<li><a href="./Preview2D"><strong>2D Preview</strong></a></li>
+<li><a href="./preview3D"><strong>3D Preview</strong></a></li>
 </ul>
 <h2 id="layers">Layers</h2>
 <ul>
@@ -31,11 +35,11 @@
 <li><a href="./Pencil"><strong>Pencil</strong></a></li>
 <li><a href="./Brush"><strong>Brush</strong></a></li>
 <li><a href="./Eraser"><strong>Eraser</strong></a></li>
-<li><a href="./Bucket2D"><strong>Bucket 2D</strong></a></li>
-<li><a href="./Bucket3D"><strong>Bucket 3D</strong></a></li>
+<li><a href="./Bucket"><strong>Bucket</strong></a></li>
 <li><a href="./Line"><strong>Line</strong></a></li>
 <li><a href="./Rectangle"><strong>Rectangle</strong></a></li>
 <li><a href="./Circle"><strong>Circle</strong></a></li>
+<li><a href="./RaiseLower"><strong>Raise/Lower</strong></a></li>
 <li><a href="./ColorReplace"><strong>Color Replace</strong></a></li>
 <li><a href="./ColorPicker"><strong>Color Picker</strong></a></li>
 <li><a href="./Move"><strong>Move</strong></a></li>
@@ -55,6 +59,7 @@
 <ul>
 <li><a href="./PerformanceCanvasSize"><strong>Canvas Size</strong></a></li>
 <li><a href="./PerformanceTools"><strong>Tools</strong></a></li>
+<li><a href="./Shaders"><strong>Shaders</strong></a></li>
 </ul>
 <h2 id="guides">Guides</h2>
 <ul>
