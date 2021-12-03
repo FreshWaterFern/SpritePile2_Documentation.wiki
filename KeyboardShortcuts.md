@@ -1,6 +1,3 @@
-<!DOCTYPE html>
-<html>
-
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="keyboard-shortcuts">Keyboard Shortcuts</h1>
@@ -12,8 +9,7 @@
 <li><strong>Pencil</strong> - (<em>P</em>)</li>
 <li><strong>Brush</strong> - (<em>B</em>)</li>
 <li><strong>Eraser</strong> - (<em>E</em>)</li>
-<li><strong>Bucket 2D</strong> - (<em>G</em>)</li>
-<li><strong>Bucket 3D</strong> - (<em>T</em>)</li>
+<li><strong>Bucket</strong> - (<em>G</em>)</li>
 <li><strong>Line</strong> - (<em>L</em>)</li>
 <li><strong>Rectangle</strong> - (<em>U</em>)</li>
 <li><strong>Circle</strong> - (<em>O</em>)</li>
@@ -26,6 +22,13 @@
 <li><strong>Symmetry, Y</strong> - (<em>2</em>)</li>
 <li><strong>Symmetry, X</strong> - (<em>3</em>)</li>
 <li><strong>Symmetry, XY</strong> - (<em>4</em>)</li>
+<li><strong>Rotate, Left</strong> - (<em>Shift</em> + <em>Q</em>)</li>
+<li><strong>Rotate, Right</strong> - (<em>Shift</em> + <em>E</em>)</li>
+<li><strong>Rotate, North</strong> - (<em>Shift</em> + <em>W</em>)</li>
+<li><strong>Rotate, South</strong> - (<em>Shift</em> + <em>S</em>)</li>
+<li><strong>Rotate, East</strong> - (<em>Shift</em> + <em>D</em>)</li>
+<li><strong>Rotate, West</strong> - (<em>Shift</em> + <em>A</em>)</li>
+<li><strong>Preview (Z Tilt)</strong> - (<em>Shift</em> + <em>Left Mouse Button</em>) - <em>While mouse is over the preview window</em></li>
 </ul>
 </div>
 </body>
