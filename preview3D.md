@@ -17,10 +17,10 @@ Holding <strong>Shift</strong> increases your speed while moving/ascending/desce
 <h2 id="lighting">Lighting</h2>
 <h3 id="sun-rotation">Sun Rotation</h3>
 <p>Press the right mouse button and moving the mouse horizontally to change the sun’s rotation.</p>
-<p><img src="https://i.imgur.com/jj7eaf4.gif" alt=""></p>
+<p><img src="https://i.imgur.com/bhiclr6.gif" alt=""></p>
 <h3 id="sun-angle">Sun Angle</h3>
 <p>Press the right mouse button and moving the mouse vertically to change the sun’s angle.</p>
-<p><img src="https://i.imgur.com/FuCzHC5.gif" alt=""></p>
+<p><img src="https://i.imgur.com/ZUlcPqb.gif" alt=""></p>
 </div>
 </body>
 
