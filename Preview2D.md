@@ -7,7 +7,7 @@
 <p>The model can be moved around the scene by right clicking the preview window and dragging the mouse.</p>
 <p>Holding shift and left clicking the preview window lets you change the tilt perspective of your sprites stack. Drag the mouse vertically to adjust the tilt.</p>
 <h1 id="render-modes">Render Modes</h1>
-<p><img src="https://20577194-782509413114369281.preview.editmysite.com/uploads/2/0/5/7/20577194/2dviews_orig.gif" alt=""></p>
+<p><img src="https://i.imgur.com/bazJQ5y.gif" alt=""></p>
 <h2 id="basic">Basic</h2>
 <p>This provides you a 1:1 representation of what a sprite stack will look if it is drawn in a game engine without any outside sources affecting it.</p>
 <h2 id="screenspace">Screenspace</h2>
