@@ -2,12 +2,12 @@
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="preview---2d">Preview - 2D</h1>
 <p>Sprite stacking is a 2D art style and so it is necessary to be able to view your work in a fashion that resembles the final product. In some cases, creating a nice-looking sprite stack is difficult due to the way that colors can overlap at different perspectives. We have a few different visual effects that can give us a better sense of depth in a scene.</p>
-<p><img src="https://i.imgur.com/bazJQ5y.gif" alt=""></p>
 <h1 id="controls">Controls</h1>
 <p>You can rotate the model by left clicking the preview window and dragging the mouse horizontally.</p>
 <p>The model can be moved around the scene by right clicking the preview window and dragging the mouse.</p>
 <p>Holding shift and left clicking the preview window lets you change the tilt perspective of your sprites stack. Drag the mouse vertically to adjust the tilt.</p>
 <h1 id="render-modes">Render Modes</h1>
+<p><img src="https://imgur.com/kTEjzQ5.gif" alt=""></p>
 <h2 id="basic">Basic</h2>
 <p>This provides you a 1:1 representation of what a sprite stack will look if it is drawn in a game engine without any outside sources affecting it.</p>
 <h2 id="screenspace">Screenspace</h2>
