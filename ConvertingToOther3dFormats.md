@@ -20,12 +20,12 @@ Be sure that you disable X-Mirroring!</p>
 <h2 id="import-our-obj-file">4) Import Our OBJ File</h2>
 <p>You can find the import option by following <strong>File</strong> --&gt; <strong>Import</strong> --&gt; <strong>Wavefront (.OBJ)</strong></p>
 <p><img src="https://i.imgur.com/YljGBpd.png" alt=""></p>
-<p>If you want to avoid fixing the rotation set your import settings to match the ones shown here.<br>
+<p>If you want to avoid fixing the rotation (as shown in step 4a) set your import settings to match the ones shown here.<br>
 <img src="https://i.imgur.com/XZh4Qj4.png" alt=""></p>
 <p>Forward: Y Forward<br>
 Up: Z Up</p>
 <p>Now you just need to find your file and import it!</p>
-<h2 id="fixing-rotation-issue">4.5) Fixing Rotation Issue</h2>
+<h2 id="a-fixing-rotation-issue">4a) Fixing Rotation Issue</h2>
 <p>When you first import the OBJ model you’ll notice that it’s rotated. This is easy to fix!</p>
 <p><img src="https://i.imgur.com/Cpd9b4N.png" alt=""></p>
 <p>Just click on the model (in the 3D space) and then you’ll see on the right-hand side of the screen that you have some new options! Look for the rotation that is set to 90 and change it to 0.</p>
