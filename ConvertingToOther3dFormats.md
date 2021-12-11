@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html>
-
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="converting-to-other-3d-formats">Converting To Other 3D Formats</h1>
 <p>The <strong>.OBJ</strong> file format is the only 3D format that SpritePile 2.0 currently supports. Fortunately <strong>.OBJ</strong> is a very widely excepted file format and can be easily converted into other common formats such as <strong>.FBX</strong> and <strong>.DAE</strong>. In this short guide we will learn how to easily convert to other 3D file formats.</p>
 <h2 id="export-your-project-to-obj">1) Export Your Project To OBJ</h2>
-<p>This step is pretty self-explanatory but if you want additional information you can read more <a href="./ExportOBJ">here</a>.</p>
+<p>This step is pretty self-explanatory but if you want additional information you can read more <a href="./ExportOBJ">here</a>.<br>
+Be sure that you disable X-Mirroring!</p>
 <p><img src="https://i.imgur.com/IZXXlA2.png" alt=""></p>
 <h2 id="open-blender">2) Open Blender</h2>
 <p>Blender is fantastic and free! You can download it from their website or from Steam. I would recommend just using whatever version is currently being distributed on Steam.</p>
@@ -22,8 +20,12 @@
 <h2 id="import-our-obj-file">4) Import Our OBJ File</h2>
 <p>You can find the import option by following <strong>File</strong> --&gt; <strong>Import</strong> --&gt; <strong>Wavefront (.OBJ)</strong></p>
 <p><img src="https://i.imgur.com/YljGBpd.png" alt=""></p>
+<p>If you want to avoid fixing the rotation set your import settings to match the ones shown here.<br>
+<img src="https://i.imgur.com/XZh4Qj4.png" alt=""></p>
+<p>Forward: Y Forward<br>
+Up: Z Up</p>
 <p>Now you just need to find your file and import it!</p>
-<h2 id="fixing-rotation-issue">5) Fixing Rotation Issue</h2>
+<h2 id="fixing-rotation-issue">4.5) Fixing Rotation Issue</h2>
 <p>When you first import the OBJ model you’ll notice that it’s rotated. This is easy to fix!</p>
 <p><img src="https://i.imgur.com/Cpd9b4N.png" alt=""></p>
 <p>Just click on the model (in the 3D space) and then you’ll see on the right-hand side of the screen that you have some new options! Look for the rotation that is set to 90 and change it to 0.</p>
@@ -31,7 +33,7 @@
 <p><img src="https://i.imgur.com/XDdxHjV.png" alt=""></p>
 <p>If you’ve done it correctly then your model should now be rotated properly.</p>
 <p><img src="https://i.imgur.com/iCF9dq8.png" alt=""></p>
-<h2 id="export-to-your-desired-file-format">6) Export To Your Desired File Format</h2>
+<h2 id="export-to-your-desired-file-format">5) Export To Your Desired File Format</h2>
 <p>Finally we just need to export our model to our desired file format. For <strong>.FBX</strong> you would go <strong>File</strong> --&gt; <strong>Export</strong> --&gt; <strong>FBX (.fbx)</strong>.</p>
 <p><img src="https://i.imgur.com/6aMC2vE.png" alt=""></p>
 <h2 id="final-thoughts">Final Thoughts</h2>
