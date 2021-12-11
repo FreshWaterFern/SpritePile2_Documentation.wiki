@@ -4,7 +4,7 @@
 <p>The <strong>.OBJ</strong> file format is the only 3D format that SpritePile 2.0 currently supports. Fortunately <strong>.OBJ</strong> is a very widely excepted file format and can be easily converted into other common formats such as <strong>.FBX</strong> and <strong>.DAE</strong>. In this short guide we will learn how to easily convert to other 3D file formats.</p>
 <h2 id="export-your-project-to-obj">1) Export Your Project To OBJ</h2>
 <p>This step is pretty self-explanatory but if you want additional information you can read more <a href="./ExportOBJ">here</a>.<br>
-Be sure that you disable X-Mirroring!</p>
+Be sure that you enable X-Mirroring!</p>
 <p><img src="https://i.imgur.com/IZXXlA2.png" alt=""></p>
 <h2 id="open-blender">2) Open Blender</h2>
 <p>Blender is fantastic and free! You can download it from their website or from Steam. I would recommend just using whatever version is currently being distributed on Steam.</p>
