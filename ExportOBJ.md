@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<html>
+
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="export---obj">Export - OBJ</h1>
@@ -10,6 +13,8 @@
 <h2 id="optimize-triangle-count">Optimize Triangle Count</h2>
 <p>This setting is recommended if you intend on using this model in any realtime application such as a video game. There really is no reason to disable this option unless you really need the model in its unoptimized format.</p>
 <p><img src="https://i.imgur.com/BiqxJvL.png" alt="enter image description here">The <strong>good</strong> model is optimized while the <strong>yucky</strong> model is not. You can see that each voxel on the <strong>yucky</strong> model is rendered and has all 6 faces. The <strong>good</strong> model groups voxels that are the same color into larger cubes to reduce the number of triangles/faces. This method of optimization is called <strong>Seabass³</strong>.</p>
+<p>Here’s another look at what the optimization does. You can see that cubes have their faces grouped together where possible.<br>
+<img src="https://i.imgur.com/6AUB1yq.gif" alt="enter image description here"></p>
 <h2 id="create-folder">Create Folder</h2>
 <p>When the model is created the file will be placed into a new folder with the same name as the OBJ file. All material files will be placed into this folder as well.</p>
 </div>
