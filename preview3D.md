@@ -1,7 +1,7 @@
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="preview---3d">Preview - 3D</h1>
-<p>Despite sprite stacking being a primarily 2D art style I felt that it would be fun to provide some 3D functionality.<br>
+<p>Despite sprite stacking being a primarily 2D art style I felt that it would be fun to provide 3D functionality.<br>
 You can preview your beautiful scenes in a beautifully rendered 3D environment and fly around the scene like a little bird.</p>
 <p><img src="https://i.imgur.com/vaZvyqR.png" alt=""></p>
 <h1 id="getting-started">Getting Started</h1>
