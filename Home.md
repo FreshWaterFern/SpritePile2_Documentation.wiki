@@ -1,7 +1,7 @@
 <body class="stackedit">
   <div class="stackedit__html"><h1 id="spritepile-2.0">SpritePile 2.0</h1>
-<p>This tool was designed with the intention of making sprite stack art easier to create. It provides many of the expected tools for drawing and a number of very useful export options.</p>
-<p>Though it’s not the core focus of the tool, it can also be used to create 3D voxel art. You can export 3D models for use in Blender/Unity/Unreal engine.</p>
+<p>This tool was designed with the intention of making sprite stack art easier to create. You can export 3D models for use in Blender/Unity/Unreal engine. It provides many of the expected tools for drawing and a number of very useful export options.</p>
+<p>The documentation should provide information on every feature/tool but if you feel that there is undocumented information that should be included then please reach out to me with the <em>bug report</em> feature.</p>
 <h1 id="table-of-contents">Table of Contents</h1>
 <h2 id="basic-functionality">Basic functionality</h2>
 <ul>
@@ -26,6 +26,7 @@
 <ul>
 <li><a href="./AddingRemovingLayers"><strong>Adding/Removing Layers</strong></a></li>
 <li><a href="./DrawingSelectingMultipleLayers"><strong>Drawing And Selecting Multiple Layers</strong></a></li>
+<li><a href="./CopyPasteLayers"><strong>Copy/Paste Layers</strong></a></li>
 </ul>
 <h2 id="drawing">Drawing</h2>
 <ul>
@@ -61,6 +62,7 @@
 <h2 id="guides">Guides</h2>
 <ul>
 <li><a href="./ConvertingToOther3dFormats"><strong>Converting To Other 3D File Formats</strong></a></li>
+<li><a href="./ColorManagement"><strong>Color Management</strong></a></li>
 </ul>
 <h2 id="miscellaneous">Miscellaneous</h2>
 <ul>
@@ -69,7 +71,7 @@
 </ul>
 <blockquote>
 <p>Created by Sebastian Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
-Last updated: 12/05/2021</p>
+Last updated: 01/05/2021</p>
 </blockquote>
 </div>
 </body>
