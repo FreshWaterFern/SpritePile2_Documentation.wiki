@@ -17,6 +17,9 @@ Be sure that you enable X-Mirroring!</p>
 <p><img src="https://i.imgur.com/HFx2bgl.png" alt=""></p>
 <p>Now all you have to do is click “Delete Hierarchy”.</p>
 <p><img src="https://i.imgur.com/BmsG74R.png" alt=""></p>
+<h3 id="b-fix-the-color-management">3b) Fix the color management</h3>
+<p>Find the <em>Color Management</em> options, set <em>Display Device</em> to <em>None</em> and <em>Sequencer</em> to <em>Raw</em>.<br>
+This information is also available <a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki/ColorManagement">here</a>.</p>
 <h2 id="import-our-obj-file">4) Import Our OBJ File</h2>
 <p>You can find the import option by following <strong>File</strong> --&gt; <strong>Import</strong> --&gt; <strong>Wavefront (.OBJ)</strong></p>
 <p><img src="https://i.imgur.com/YljGBpd.png" alt=""></p>
