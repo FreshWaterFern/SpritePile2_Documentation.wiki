@@ -49,6 +49,7 @@
 </ul>
 <h2 id="export">Export</h2>
 <ul>
+<li><a href="./ExportSheet"><strong>Sheet</strong></a></li>
 <li><a href="./ExportSlices"><strong>Slices</strong></a></li>
 <li><a href="./ExportGif"><strong>GIF</strong></a></li>
 <li><a href="./ExportOBJ"><strong>OBJ</strong></a></li>
