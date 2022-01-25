@@ -14,10 +14,10 @@
 <li><strong>Rectangle</strong> - (<em>U</em>)</li>
 <li><strong>Circle</strong> - (<em>O</em>)</li>
 <li><strong>Pencil</strong> - (<em>P</em>)</li>
+<li><strong>Raise/Lower</strong> - (<em>T</em>)</li>
 <li><strong>Color Replace</strong> - (<em>R</em>)</li>
 <li><strong>Color Picker</strong> - (<em>I</em>)</li>
-<li><strong>Selection</strong> - (<em>N</em>)</li>
-<li><strong>Move</strong> - (<em>M</em>)</li>
+<li><strong>Selection</strong> - (<em>M</em>)</li>
 <li><strong>Symmetry, None</strong> - (<em>1</em>)</li>
 <li><strong>Symmetry, Y</strong> - (<em>2</em>)</li>
 <li><strong>Symmetry, X</strong> - (<em>3</em>)</li>
