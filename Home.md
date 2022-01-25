@@ -72,7 +72,7 @@
 </ul>
 <blockquote>
 <p>Created by Sebastian Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
-Last updated: 01/05/2021</p>
+Last updated: 01/25/2022</p>
 </blockquote>
 </div>
 </body>
