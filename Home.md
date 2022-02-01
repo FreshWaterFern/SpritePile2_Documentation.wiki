@@ -40,7 +40,7 @@
 <li><a href="./RaiseLower"><strong>Raise/Lower</strong></a></li>
 <li><a href="./ColorReplace"><strong>Color Replace</strong></a></li>
 <li><a href="./ColorPicker"><strong>Color Picker</strong></a></li>
-<li><a href="./Move"><strong>Move</strong></a></li>
+<li><a href="./Selection"><strong>Selection</strong></a></li>
 </ul>
 <h2 id="import">Import</h2>
 <ul>
@@ -72,7 +72,7 @@
 </ul>
 <blockquote>
 <p>Created by Sebastian Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
-Last updated: 01/25/2022</p>
+Last updated: 02/01/2022</p>
 </blockquote>
 </div>
 </body>
