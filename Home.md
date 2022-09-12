@@ -71,7 +71,7 @@
 <li><a href="./Juice"><strong>Juice</strong></a></li>
 </ul>
 <blockquote>
-<p>Created by Fern Nigro, find me on <a href="https://twitter.com/Seabass_N">Twitter</a><br>
+<p>Created by Fern Nigro, find me on <a href="https://twitter.com/FreshWaterFern">Twitter</a><br>
 Last updated: 02/01/2022</p>
 </blockquote>
 </div>
