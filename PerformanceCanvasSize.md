@@ -1,4 +1,4 @@
-<body class="stackedit">1
+<body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="performance---canvas-size">Performance - Canvas Size</h1>
 <p>The size of your canvas directly affects performance. It is biggest factor in terms of performance issues so be sure to read this section carefully!</p>
