@@ -1,4 +1,4 @@
-<body class="stackedit">
+<body class="stackedit">1
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="export---sheet">Export - Sheet</h1>
 <p>The sheet option is the best if you’re trying to reduce preformance overhead in your game. Instead of having to render each slice to create a stack of images you can pre-render the stack at a variable number of angles.</p>
