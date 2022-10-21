@@ -5,5 +5,5 @@
 <p>Press the left mouse button to start a selection rectangle. A preview of the rectangle will be displayed on the canvas. You can press the left mouse button again to finalize the selection. You can drag the selection around by clicking within the rectangle and dragging it around. To deselect the selection just press the Escape key.</p>
 </div>
 </body>
-
+1
 </html>
