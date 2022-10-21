@@ -1,4 +1,4 @@
-<body class="stackedit">
+<body class="stackedit">1
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="keyboard-shortcuts">Keyboard Shortcuts</h1>
 <p>Knowing keyboard shortcuts can save you tons of time clicking through menus. They also can be modified indirectly through keybind changes. Here’s a list of every currently available shortcut!</p>
