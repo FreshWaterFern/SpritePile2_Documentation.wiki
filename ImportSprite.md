@@ -1,4 +1,4 @@
-<body class="stackedit">1
+<body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="import---sprite">Import - Sprite</h1>
 <p>This feature was added more for the novelty of it. It’s a fun way to convert a flat 2D image into a semi-3D voxel model.</p>
