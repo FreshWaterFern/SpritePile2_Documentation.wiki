@@ -5,5 +5,5 @@
 <p>Pressing the left mouse will replace the selected color with the primary color. Right clicking will act as an eraser unless the secondary color setting is enabled.</p>
 </div>
 </body>
-1
+
 </html>
