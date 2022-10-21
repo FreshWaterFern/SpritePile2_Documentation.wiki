@@ -1,4 +1,4 @@
-<body class="stackedit">1
+<body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="performance---tools">Performance - Tools</h1>
 <p>Certain tools can cause SpritePile to freeze for extended amounts of times. Be sure to use the tools as recommended or be very patient. I will only include the tools that have the most performance impact.</p>
