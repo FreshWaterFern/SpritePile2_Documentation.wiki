@@ -5,5 +5,5 @@
 <p>Pressing the left mouse will set the primary color to the color below the mouse. Pressing the right mouse button will do the same behavior but assign the color to the secondary color slot.</p>
 </div>
 </body>
-1
+
 </html>
