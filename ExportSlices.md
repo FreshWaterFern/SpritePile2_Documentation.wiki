@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>1
+<html>
 
 <body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
