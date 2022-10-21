@@ -1,4 +1,4 @@
-<body class="stackedit">
+<body class="stackedit">1
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h2 id="toggling-between-the-two-buckets">Toggling between the two buckets</h2>
 <p>You can click the bucket tool a second time to toggle between 2D and 3D mode.</p>
