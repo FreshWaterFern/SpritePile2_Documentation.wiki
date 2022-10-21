@@ -1,4 +1,4 @@
-<body class="stackedit">1
+<body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="export---gif">Export - GIF</h1>
 <p>The GIF export is a great way to showcase your work. It’s unfortunately not particularly useful for much else.</p>
