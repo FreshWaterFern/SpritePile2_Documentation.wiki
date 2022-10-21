@@ -1,4 +1,4 @@
-<body class="stackedit">1
+<body class="stackedit">
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="color-palettes">Color Palettes</h1>
 <h2 id="load">Load</h2>
