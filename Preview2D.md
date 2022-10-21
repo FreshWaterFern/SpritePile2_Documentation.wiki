@@ -1,4 +1,4 @@
-<body class="stackedit">
+<body class="stackedit">1
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="preview---2d">Preview - 2D</h1>
 <p>Sprite stacking is a 2D art style and so it is necessary to be able to view your work in a fashion that resembles the final product. In some cases, creating a nice-looking sprite stack is difficult due to the way that colors can overlap at different perspectives. We have a few different visual effects that can give us a better sense of depth in a scene.</p>
