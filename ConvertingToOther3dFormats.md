@@ -1,4 +1,4 @@
-<body class="stackedit">
+<body class="stackedit">1
   <div class="stackedit__html"><p><a href="https://github.com/Seabass-PE/SpritePile2_Documentation/wiki">Table of Contents</a></p>
 <h1 id="converting-to-other-3d-formats">Converting To Other 3D Formats</h1>
 <p>The <strong>.OBJ</strong> file format is the only 3D format that SpritePile 2.0 currently supports. Fortunately <strong>.OBJ</strong> is a very widely excepted file format and can be easily converted into other common formats such as <strong>.FBX</strong> and <strong>.DAE</strong>. In this short guide we will learn how to easily convert to other 3D file formats.</p>
