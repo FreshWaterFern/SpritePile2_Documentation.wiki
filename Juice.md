@@ -13,7 +13,7 @@ The range accepted for this setting is <em>0 - 5</em>.</p>
 <h2 id="screen-shake">Screen Shake</h2>
 <p>The screen will shake violently when you’re drawing. You can disable this by setting it to 0.<br>
 The range accepted for this setting is <em>0 - 15</em>.</p>
-<p>I’d personally recommend setting this to <em>2</em> but I’ve leave this disabled by default.</p>
+<p>I’d personally recommend setting this to <em>2</em> but I’ve left this disabled by default.</p>
 </div>
 </body>
 
