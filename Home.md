@@ -46,6 +46,7 @@
 <ul>
 <li><a href="./ImportSlices"><strong>Slices</strong></a></li>
 <li><a href="./ImportSprite"><strong>Sprite</strong></a></li>
+<li><strong>VOX (Magica Voxel)</strong></li>
 </ul>
 <h2 id="export">Export</h2>
 <ul>
@@ -53,6 +54,8 @@
 <li><a href="./ExportSlices"><strong>Slices</strong></a></li>
 <li><a href="./ExportGif"><strong>GIF</strong></a></li>
 <li><a href="./ExportOBJ"><strong>OBJ</strong></a></li>
+<li><strong>glTF</strong></li>
+<li><strong>VOX (Magica Voxel)</strong></li>
 </ul>
 <h2 id="performance">Performance</h2>
 <ul>
