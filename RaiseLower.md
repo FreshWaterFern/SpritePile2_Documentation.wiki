@@ -30,7 +30,7 @@ The copied voxels keep the color of the voxel they came from, so a multi-colored
 - **Canvas limits.** Voxels stop at the top or bottom layer of the canvas. If you need more room, use Resize Canvas first.
 - **Symmetry.** The tool respects the canvas symmetry settings, so a raise on one side is mirrored on the other.
 - **Strokes only grow.** Dragging back towards the center does not remove voxels that were already added during the stroke. If you overshoot, release the button and use Undo (**Control+Z**). Each stroke is a single undo step.
-- **Centre stays put.** The center of the effect is where you first clicked. Moving the mouse during the stroke only changes the height, it does not move the circle.
+- **Center stays put.** The center of the effect is where you first clicked. Moving the mouse during the stroke only changes the height, it does not move the circle.
 
 # Tips
 
